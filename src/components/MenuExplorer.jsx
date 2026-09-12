@@ -28,6 +28,7 @@ const iconMap = {
 export default function MenuExplorer({ initialCategory = 'all', openBookingModal }) {
   const [activeCategory, setActiveCategory] = useState(initialCategory);
   const [selectedDietary, setSelectedDietary] = useState('all');
+  const [activeDrinkSubCategory, setActiveDrinkSubCategory] = useState('all');
   const [searchQuery, setSearchQuery] = useState('');
 
   const dietaryOptions = [
@@ -38,10 +39,30 @@ export default function MenuExplorer({ initialCategory = 'all', openBookingModal
     { id: 'df', label: 'Dairy-Free (DF)' }
   ];
 
+  const drinkSubCategories = [
+    { id: 'all', label: 'All Drinks & Cellar (58)' },
+    { id: 'cocktails', label: 'Signature Cocktails (9)' },
+    { id: 'wine', label: 'Palace Wines (16)' },
+    { id: 'spirits', label: 'Spirits & Rakı (20)' },
+    { id: 'mocktails', label: 'Mocktails (3)' },
+    { id: 'lemonades-soft', label: 'Lemonades & Soft Drinks (8)' },
+    { id: 'hot-drinks', label: 'Coffee & Tea (2)' }
+  ];
+
   const filteredItems = useMemo(() => {
     return menuItems.filter((item) => {
       // Category match
       const matchCategory = activeCategory === 'all' || item.category === activeCategory;
+
+      // Drinks subcategory match
+      let matchDrinkSub = true;
+      if (activeCategory === 'drinks' && activeDrinkSubCategory !== 'all') {
+        if (activeDrinkSubCategory === 'lemonades-soft') {
+          matchDrinkSub = item.subCategory === 'lemonades' || item.subCategory === 'soft-drinks';
+        } else {
+          matchDrinkSub = item.subCategory === activeDrinkSubCategory;
+        }
+      }
 
       // Dietary match
       const matchDietary =
@@ -49,15 +70,18 @@ export default function MenuExplorer({ initialCategory = 'all', openBookingModal
         item.dietary.some((d) => d.toLowerCase().includes(selectedDietary.toLowerCase()));
 
       // Search match
+      const q = searchQuery.trim().toLowerCase();
       const matchSearch =
-        !searchQuery.trim() ||
-        item.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
-        item.description.toLowerCase().includes(searchQuery.toLowerCase()) ||
-        item.century.toLowerCase().includes(searchQuery.toLowerCase());
+        !q ||
+        item.name.toLowerCase().includes(q) ||
+        item.description.toLowerCase().includes(q) ||
+        item.century.toLowerCase().includes(q) ||
+        (item.subCategory && item.subCategory.toLowerCase().includes(q)) ||
+        (item.tags && item.tags.some((t) => t.toLowerCase().includes(q)));
 
-      return matchCategory && matchDietary && matchSearch;
+      return matchCategory && matchDrinkSub && matchDietary && matchSearch;
     });
-  }, [activeCategory, selectedDietary, searchQuery]);
+  }, [activeCategory, activeDrinkSubCategory, selectedDietary, searchQuery]);
 
   return (
     <section id="menu" style={{ padding: '5rem 0', background: 'var(--bg-primary)' }}>
@@ -100,7 +124,7 @@ export default function MenuExplorer({ initialCategory = 'all', openBookingModal
             />
             <input
               type="text"
-              placeholder="Search dishes (e.g. Kuzu Tandır, Künefe, Hummus)..."
+              placeholder="Search dishes or drinks (e.g. Kuzu Tandır, Peace 2419, Yeni Raki, Pinot, Lemonade)..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               className="form-input"
@@ -144,7 +168,12 @@ export default function MenuExplorer({ initialCategory = 'all', openBookingModal
             return (
               <button
                 key={cat.id}
-                onClick={() => setActiveCategory(cat.id)}
+                onClick={() => {
+                  setActiveCategory(cat.id);
+                  if (cat.id !== 'drinks') {
+                    setActiveDrinkSubCategory('all');
+                  }
+                }}
                 className={`menu-tab-btn ${activeCategory === cat.id ? 'active' : ''}`}
               >
                 <IconComp size={16} />
@@ -153,6 +182,54 @@ export default function MenuExplorer({ initialCategory = 'all', openBookingModal
             );
           })}
         </div>
+
+        {/* Drink Sub-navigation Pills (shown when Drinks tab is selected) */}
+        {activeCategory === 'drinks' && (
+          <div
+            style={{
+              display: 'flex',
+              alignItems: 'center',
+              gap: '0.5rem',
+              flexWrap: 'wrap',
+              marginBottom: '2rem',
+              padding: '0.85rem 1.25rem',
+              background: 'rgba(212, 175, 55, 0.05)',
+              borderRadius: 'var(--radius-md)',
+              border: '1px solid rgba(212, 175, 55, 0.18)'
+            }}
+          >
+            <span
+              style={{
+                fontSize: '0.8rem',
+                fontWeight: '700',
+                color: 'var(--gold-primary)',
+                textTransform: 'uppercase',
+                letterSpacing: '0.05em',
+                marginRight: '0.4rem',
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '0.35rem'
+              }}
+            >
+              <Wine size={14} />
+              <span>Cellar & Bar:</span>
+            </span>
+            {drinkSubCategories.map((sub) => (
+              <button
+                key={sub.id}
+                onClick={() => setActiveDrinkSubCategory(sub.id)}
+                className={`dietary-chip ${activeDrinkSubCategory === sub.id ? 'active' : ''}`}
+                style={{
+                  cursor: 'pointer',
+                  fontSize: '0.82rem',
+                  padding: '0.35rem 0.85rem'
+                }}
+              >
+                {sub.label}
+              </button>
+            ))}
+          </div>
+        )}
 
         {/* Menu Items Grid */}
         {filteredItems.length > 0 ? (
@@ -165,8 +242,24 @@ export default function MenuExplorer({ initialCategory = 'all', openBookingModal
                       <h3 className="menu-dish-title">{item.name}</h3>
                       <div className="menu-dish-century">{item.century}</div>
                     </div>
-                    <div className="menu-dish-price">
-                      {typeof item.price === 'number' ? `$${item.price}` : item.price}
+                    <div className="menu-dish-price" style={{ textAlign: 'right', flexShrink: 0 }}>
+                      <div>{typeof item.price === 'number' ? `$${item.price}` : item.price}</div>
+                      {item.priceUnit && (
+                        <span
+                          style={{
+                            display: 'block',
+                            fontSize: '0.68rem',
+                            color: 'var(--gold-primary)',
+                            fontWeight: '600',
+                            fontFamily: 'var(--font-body)',
+                            letterSpacing: '0.04em',
+                            textTransform: 'uppercase',
+                            marginTop: '2px'
+                          }}
+                        >
+                          {item.priceUnit}
+                        </span>
+                      )}
                     </div>
                   </div>
 

@@ -7,7 +7,7 @@ export const menuCategories = [
   { id: 'banquet', name: "Locksmith's Table", icon: 'Wine' },
   { id: 'vegetarian', name: 'Vegetarian & Vegan', icon: 'HeartHandshake' },
   { id: 'desserts', name: 'Palace Desserts', icon: 'Sparkles' },
-  { id: 'drinks', name: 'Beverages & Raki', icon: 'Coffee' }
+  { id: 'drinks', name: 'Drinks, Wine & Rakı', icon: 'Wine' }
 ];
 
 export const menuItems = [
@@ -433,10 +433,742 @@ export const menuItems = [
     tags: ['Daily Special', 'Ask Our Team']
   },
 
-  // --- BEVERAGES & RAKI ---
+  // --- PALACE DRINKS, CELLAR & MIXOLOGY ---
+  // --- SIGNATURE COCKTAILS (PAGE 3) ---
+  {
+    id: 'cocktail-peace-2419',
+    category: 'drinks',
+    subCategory: 'cocktails',
+    name: 'Peace 2419',
+    century: 'Palace Signature Cocktail',
+    price: 22,
+    dietary: ['vg'],
+    description: 'Turkish delight infused gin, white crème de cacao, vanilla and rose.',
+    popular: true,
+    tags: ['House Signature', 'Rose & Turkish Delight']
+  },
+  {
+    id: 'cocktail-lions-milk',
+    category: 'drinks',
+    subCategory: 'cocktails',
+    name: 'Lions Milk',
+    century: 'Traditional Rakı Mixology',
+    price: 20,
+    dietary: ['vg', 'gf'],
+    description: 'Traditional Raki drink, fresh lemon, cucumber and mint.',
+    popular: true,
+    tags: ['Authentic Rakı', 'Refreshing']
+  },
+  {
+    id: 'cocktail-anatolian-rock',
+    category: 'drinks',
+    subCategory: 'cocktails',
+    name: 'Anatolian Rock',
+    century: 'Palace Spiced Signature',
+    price: 24,
+    dietary: ['vg'],
+    description: 'Whisky, Turkish black tea, Ottoman love elixir, aphrodisiac spices with house-made marmalade.',
+    popular: true,
+    tags: ['Chef Recommendation', 'Ottoman Spices']
+  },
+  {
+    id: 'cocktail-nefes',
+    category: 'drinks',
+    subCategory: 'cocktails',
+    name: 'Nefes',
+    century: 'Palace Signature Cocktail',
+    price: 21,
+    dietary: ['vg', 'gf'],
+    description: 'Vodka, pineapple, coconut juice with mint.',
+    popular: false,
+    tags: ['Tropical & Fresh', 'Vodka Base']
+  },
+  {
+    id: 'cocktail-deja-vu',
+    category: 'drinks',
+    subCategory: 'cocktails',
+    name: 'Deja Vu',
+    century: 'Palace Signature Cocktail',
+    price: 22,
+    dietary: ['vg'],
+    description: 'Gin, fresh cherry juice, bubble liqueur, white chocolate.',
+    popular: true,
+    tags: ['Sour Cherry & Chocolate', 'Gin Base']
+  },
+  {
+    id: 'cocktail-ab-i-hayat',
+    category: 'drinks',
+    subCategory: 'cocktails',
+    name: 'Ab-ı Hayat',
+    century: 'Palace Signature Cocktail',
+    price: 22,
+    dietary: ['vg', 'gf'],
+    description: 'Hibiscus infused tequila, sage and sour mix.',
+    popular: true,
+    tags: ['Hibiscus Tequila', 'Sage Infused']
+  },
+  {
+    id: 'cocktail-ottoman-silkway',
+    category: 'drinks',
+    subCategory: 'cocktails',
+    name: 'Ottoman Silkway',
+    century: 'Palace Signature Cocktail',
+    price: 22,
+    dietary: ['vg'],
+    description: 'Gin, linden tea, brown sugar, quince paste.',
+    popular: false,
+    tags: ['Linden Tea & Quince', 'Silk Road']
+  },
+  {
+    id: 'cocktail-bosphorus-breeze',
+    category: 'drinks',
+    subCategory: 'cocktails',
+    name: 'Bosphorus Breeze',
+    century: 'Palace Signature Cocktail',
+    price: 22,
+    dietary: ['vg', 'gf'],
+    description: 'Vodka, apple juice, lemon mix, Ottoman spices.',
+    popular: false,
+    tags: ['Spiced Apple', 'Bosphorus Special']
+  },
+  {
+    id: 'cocktail-midnight-at-pera',
+    category: 'drinks',
+    subCategory: 'cocktails',
+    name: 'Midnight at Pera',
+    century: 'Palace Signature Cocktail',
+    price: 22,
+    dietary: ['vg'],
+    description: 'Vodka, orchid powder liqueur, cold drip Turkish coffee, carob molasses.',
+    popular: true,
+    tags: ['Turkish Cold Drip', 'Salep Orchid']
+  },
+
+  // --- NON-ALCOHOLIC BEVERAGES / MOCKTAILS (PAGE 3) ---
+  {
+    id: 'mocktail-pey-der-pey',
+    category: 'drinks',
+    subCategory: 'mocktails',
+    name: 'Pey-Der-Pey',
+    century: 'Non-Alcoholic Palace Elixir',
+    price: 22,
+    dietary: ['v', 'vg', 'gf'],
+    description: 'Non-alcoholic vodka, pineapple, coconut juice, sour cherry and lemon.',
+    popular: true,
+    tags: ['0% ABV Mocktail', 'Sour Cherry']
+  },
+  {
+    id: 'mocktail-ab-i-kevser',
+    category: 'drinks',
+    subCategory: 'mocktails',
+    name: 'Ab-ı Kevser',
+    century: 'Non-Alcoholic Palace Elixir',
+    price: 18,
+    dietary: ['v', 'vg', 'gf'],
+    description: 'Non-alcoholic gin, watermelon lemonade, mint and strawberry.',
+    popular: true,
+    tags: ['0% ABV Mocktail', 'Watermelon & Mint']
+  },
+  {
+    id: 'mocktail-eflatun',
+    category: 'drinks',
+    subCategory: 'mocktails',
+    name: 'Eflatun',
+    century: 'Non-Alcoholic Palace Elixir',
+    price: 19,
+    dietary: ['v', 'vg', 'gf'],
+    description: 'Non-alcoholic vodka, coconut, lychee juice, lemon, lime and lavender syrup.',
+    popular: false,
+    tags: ['0% ABV Mocktail', 'Lychee & Lavender']
+  },
+
+  // --- WINES: WHITE (PAGE 1) ---
+  {
+    id: 'wine-buzbag-emir-narince',
+    category: 'drinks',
+    subCategory: 'wine',
+    name: 'Buzbağ Emir Narince',
+    century: 'White Wine • Cappadocia & Tokat, Turkey',
+    price: '$50 / $14',
+    priceUnit: 'Bottle / Glass',
+    dietary: ['vg', 'gf'],
+    description: 'Indigenous Anatolian white grape blend featuring volcanic Emir and aromatic Narince. Crisp, floral with bright citrus zest.',
+    popular: true,
+    tags: ['Turkish Indigenous', 'Bottle / Glass']
+  },
+  {
+    id: 'wine-prosecco-italy',
+    category: 'drinks',
+    subCategory: 'wine',
+    name: 'Prosecco, Italy',
+    century: 'Sparkling Wine • Veneto, Italy',
+    price: '$58 / $16',
+    priceUnit: 'Bottle / Glass',
+    dietary: ['vg', 'gf'],
+    description: 'Vibrant Italian sparkling wine with delicate effervescence, fresh green apple, white peach, and crisp floral notes.',
+    popular: false,
+    tags: ['Sparkling', 'Bottle / Glass']
+  },
+  {
+    id: 'wine-orange-skies-pinot-grigio',
+    category: 'drinks',
+    subCategory: 'wine',
+    name: 'Orange Skies Pinot Grigio',
+    century: 'White Wine • Australian Selection',
+    price: '$45 / $12',
+    priceUnit: 'Bottle / Glass',
+    dietary: ['vg', 'gf'],
+    description: 'Bright and refreshing Pinot Grigio with ripe nashi pear, citrus blossom, and a clean, mineral finish.',
+    popular: false,
+    tags: ['White Wine', 'Bottle / Glass']
+  },
+  {
+    id: 'wine-karma-chardonnay',
+    category: 'drinks',
+    subCategory: 'wine',
+    name: 'Karma Chardonnay',
+    century: 'Premium White • Denizli, Turkey',
+    price: '$68 / $18',
+    priceUnit: 'Bottle / Glass',
+    dietary: ['vg', 'gf'],
+    description: 'Barrel-fermented premium Turkish Chardonnay from Denizli vineyards. Rich, silky texture with toasted brioche, vanilla, and stone fruit.',
+    popular: true,
+    tags: ['Premium Reserve', 'Bottle / Glass']
+  },
+  {
+    id: 'wine-pera-house-white',
+    category: 'drinks',
+    subCategory: 'wine',
+    name: 'Pera House White',
+    century: 'House Selection White Wine',
+    price: '$45 / $12',
+    priceUnit: 'Bottle / Glass',
+    dietary: ['vg', 'gf'],
+    description: 'Crisp and fruit-forward house white wine curated to pair harmoniously with cold mezes, cheeses, and seafood.',
+    popular: false,
+    tags: ['House Pour', 'Bottle / Glass']
+  },
+  {
+    id: 'wine-bold-fortune-sav-blanc',
+    category: 'drinks',
+    subCategory: 'wine',
+    name: 'Bold Fortune Sav Blanc',
+    century: 'White Wine • Sauvignon Blanc',
+    price: '$45 / $12',
+    priceUnit: 'Bottle / Glass',
+    dietary: ['vg', 'gf'],
+    description: 'Expressive Sauvignon Blanc with vibrant passionfruit, zesty lime, and crisp herbaceous freshness.',
+    popular: false,
+    tags: ['Sauvignon Blanc', 'Bottle / Glass']
+  },
+  {
+    id: 'wine-moscato',
+    category: 'drinks',
+    subCategory: 'wine',
+    name: 'Moscato',
+    century: 'Sweet White Wine',
+    price: '$45 / $13',
+    priceUnit: 'Bottle / Glass',
+    dietary: ['vg', 'gf'],
+    description: 'Delicately sweet and lightly effervescent with fragrant white peach, musk, and honeyed orange blossom notes.',
+    popular: false,
+    tags: ['Sweet Wine', 'Bottle / Glass']
+  },
+
+  // --- WINES: RED (PAGE 1) ---
+  {
+    id: 'wine-buzbag-kayra-okuzgozu',
+    category: 'drinks',
+    subCategory: 'wine',
+    name: 'Buzbağ Kayra Öküzgözü',
+    century: 'Indigenous Red • Elazığ, Anatolia',
+    price: '$58 / $16',
+    priceUnit: 'Bottle / Glass',
+    dietary: ['vg', 'gf'],
+    description: 'Legendary Anatolian heritage grape "Bull\'s Eye" (Öküzgözü). Ripe red cherries, wild plums, gentle tannins, and a velvety smooth finish.',
+    popular: true,
+    tags: ['Anatolian Legend', 'Bottle / Glass']
+  },
+  {
+    id: 'wine-karma-bogazkere-merlot',
+    category: 'drinks',
+    subCategory: 'wine',
+    name: 'Karma Boğazkere Merlot',
+    century: 'Heritage Blend • Denizli & Diyarbakır, Turkey',
+    price: '$70 / $19',
+    priceUnit: 'Bottle / Glass',
+    dietary: ['vg', 'gf'],
+    description: 'Sophisticated marriage of bold indigenous Boğazkere with velvety smooth Merlot. Dark blackberries, cocoa, and dried figs.',
+    popular: true,
+    tags: ['Reserve Blend', 'Bottle / Glass']
+  },
+  {
+    id: 'wine-karma-cabernet-sauvignon',
+    category: 'drinks',
+    subCategory: 'wine',
+    name: 'Karma Cabernet Sauvignon',
+    century: 'Full-Bodied Red • Thrace & Aegean, Turkey',
+    price: '$70 / $19',
+    priceUnit: 'Bottle / Glass',
+    dietary: ['vg', 'gf'],
+    description: 'Structured and elegant Turkish Cabernet Sauvignon with ripe cassis, cedar oak spices, and refined tannins. Superb with grilled lamb.',
+    popular: false,
+    tags: ['Full Bodied', 'Bottle / Glass']
+  },
+  {
+    id: 'wine-kayra-kalecik-pinot-noir',
+    category: 'drinks',
+    subCategory: 'wine',
+    name: 'Kayra Kalecik Pinot Noir',
+    century: 'Artisan Blend • Central Anatolia, Turkey',
+    price: '$68 / $18',
+    priceUnit: 'Bottle / Glass',
+    dietary: ['vg', 'gf'],
+    description: 'Alluring blend of indigenous Kalecik Karası and Pinot Noir. Ruby red with wild raspberries, Turkish delight aromas, and floral spices.',
+    popular: false,
+    tags: ['Artisan Red', 'Bottle / Glass']
+  },
+  {
+    id: 'wine-kayra-shiraz',
+    category: 'drinks',
+    subCategory: 'wine',
+    name: 'Kayra Shiraz',
+    century: 'Spiced Red • Denizli & Thrace, Turkey',
+    price: '$68 / $18',
+    priceUnit: 'Bottle / Glass',
+    dietary: ['vg', 'gf'],
+    description: 'Bold Turkish Shiraz brimming with dark plum, cracked black pepper, liquorice, and warm toasted vanilla oak nuances.',
+    popular: false,
+    tags: ['Spiced Shiraz', 'Bottle / Glass']
+  },
+  {
+    id: 'wine-orange-skies-pinot-noir',
+    category: 'drinks',
+    subCategory: 'wine',
+    name: 'Orange Skies Pinot Noir',
+    century: 'Red Wine • Australian Selection',
+    price: '$47 / $13',
+    priceUnit: 'Bottle / Glass',
+    dietary: ['vg', 'gf'],
+    description: 'Medium-bodied, supple Pinot Noir showcasing ripe forest cherries, earthy undertones, and subtle French oak complexity.',
+    popular: false,
+    tags: ['Pinot Noir', 'Bottle / Glass']
+  },
+  {
+    id: 'wine-pera-house-red',
+    category: 'drinks',
+    subCategory: 'wine',
+    name: 'Pera House Red',
+    century: 'House Selection Red Wine',
+    price: '$45 / $12',
+    priceUnit: 'Bottle / Glass',
+    dietary: ['vg', 'gf'],
+    description: 'Smooth, fruit-forward house red crafted to complement charcoal-grilled meats and slow-cooked Ottoman braises.',
+    popular: false,
+    tags: ['House Pour', 'Bottle / Glass']
+  },
+
+  // --- WINES: ROSÉ (PAGE 1) ---
+  {
+    id: 'wine-verona-blush-rose',
+    category: 'drinks',
+    subCategory: 'wine',
+    name: 'Verona Blush Rosé',
+    century: 'Rosé Wine • Veneto, Italy',
+    price: '$62 / $16',
+    priceUnit: 'Bottle / Glass',
+    dietary: ['vg', 'gf'],
+    description: 'Elegant Italian blush rosé with fresh wild strawberries, pomegranate pearls, and crisp, invigorating acidity.',
+    popular: false,
+    tags: ['Blush Rosé', 'Bottle / Glass']
+  },
+  {
+    id: 'wine-kayra-kalecik-karasi',
+    category: 'drinks',
+    subCategory: 'wine',
+    name: 'Kayra Kalecik Karası',
+    century: 'Indigenous Rosé • Denizli, Turkey',
+    price: '$75 / $18',
+    priceUnit: 'Bottle / Glass',
+    dietary: ['vg', 'gf'],
+    description: 'Prestigious Turkish rosé made from rare Kalecik Karası grapes. Vibrant notes of pink grapefruit, wild raspberries, and citrus blossom.',
+    popular: true,
+    tags: ['Imperial Rosé', 'Bottle / Glass']
+  },
+
+  // --- SPIRITS: RAKI (PAGE 2) ---
+  {
+    id: 'spirit-yeni-raki',
+    category: 'drinks',
+    subCategory: 'spirits',
+    name: 'Yeni Raki',
+    century: 'Spirit of Anatolia • 40ml (40cc)',
+    price: 13,
+    priceUnit: 'Single Serve (40ml)',
+    dietary: ['vg', 'gf'],
+    description: 'The iconic national spirit of Turkey, twice distilled from grapes and premium Çeşme aniseed. Turns into cloudy Lion\'s Milk with chilled water.',
+    popular: true,
+    tags: ['National Spirit', '40cc Single Serve']
+  },
+  {
+    id: 'spirit-tekirdag-classic',
+    category: 'drinks',
+    subCategory: 'spirits',
+    name: 'Tekirdağ Classic',
+    century: 'Thracian Heritage Rakı • 40ml (40cc)',
+    price: 14,
+    priceUnit: 'Single Serve (40ml)',
+    dietary: ['vg', 'gf'],
+    description: 'Crafted exclusively from fresh Thracian grapes and natural artesian spring water. Velvety smooth with clean aromatic anise notes.',
+    popular: true,
+    tags: ['Fresh Grapes', '40cc Single Serve']
+  },
+  {
+    id: 'spirit-tekirdag-gold',
+    category: 'drinks',
+    subCategory: 'spirits',
+    name: 'Tekirdağ Gold',
+    century: 'Oak Barrel Aged Rakı • 40ml (40cc)',
+    price: 16,
+    priceUnit: 'Single Serve (40ml)',
+    dietary: ['vg', 'gf'],
+    description: 'Matured in high-grade oak barrels which impart a signature golden amber glow and complex, silky vanilla-anise undertones.',
+    popular: true,
+    tags: ['Oak Barrel Aged', '40cc Single Serve']
+  },
+  {
+    id: 'spirit-yeni-raki-ala',
+    category: 'drinks',
+    subCategory: 'spirits',
+    name: 'Yeni Raki Âlâ',
+    century: 'Triple Distilled Craft Rakı • 40ml (40cc)',
+    price: 17,
+    priceUnit: 'Single Serve (40ml)',
+    dietary: ['vg', 'gf'],
+    description: 'Crafted exclusively from sun-dried raisins, triple-distilled in traditional copper alembics and oak-aged. The masterclass of Turkish rakı.',
+    popular: true,
+    tags: ['Triple Distilled', '40cc Single Serve']
+  },
+
+  // --- SPIRITS: VODKA (PAGE 2) ---
+  {
+    id: 'spirit-smirnoff-vodka',
+    category: 'drinks',
+    subCategory: 'spirits',
+    name: 'Smirnoff Vodka',
+    century: 'Triple Distilled Vodka • 30ml (30cc)',
+    price: 12,
+    priceUnit: 'Single Serve (30ml)',
+    dietary: ['vg', 'gf'],
+    description: 'Triple distilled and charcoal filtered ten times for exceptional purity and a clean, crisp taste.',
+    popular: false,
+    tags: ['Vodka', '30cc Single Serve']
+  },
+  {
+    id: 'spirit-absolut-vodka',
+    category: 'drinks',
+    subCategory: 'spirits',
+    name: 'Absolut Vodka',
+    century: 'Swedish Winter Wheat • 30ml (30cc)',
+    price: 13,
+    priceUnit: 'Single Serve (30ml)',
+    dietary: ['vg', 'gf'],
+    description: 'Crafted from southern Swedish winter wheat and pristine deep-well water with a smooth grain character and hint of dried fruit.',
+    popular: false,
+    tags: ['Vodka', '30cc Single Serve']
+  },
+  {
+    id: 'spirit-belvedere',
+    category: 'drinks',
+    subCategory: 'spirits',
+    name: 'Belvedere',
+    century: 'Luxury Polish Rye • 30ml (30cc)',
+    price: 14,
+    priceUnit: 'Single Serve (30ml)',
+    dietary: ['vg', 'gf'],
+    description: 'Four-times distilled from Dankowskie gold rye and artesian well water. Silky, subtle vanilla and white pepper profile.',
+    popular: true,
+    tags: ['Super Premium', '30cc Single Serve']
+  },
+  {
+    id: 'spirit-grey-goose',
+    category: 'drinks',
+    subCategory: 'spirits',
+    name: 'Grey Goose',
+    century: 'French Winter Wheat • 30ml (30cc)',
+    price: 16,
+    priceUnit: 'Single Serve (30ml)',
+    dietary: ['vg', 'gf'],
+    description: 'Distilled in Cognac from Picardie soft winter wheat and Gensac limestone spring water. Supremely smooth and elegant.',
+    popular: true,
+    tags: ['French Luxury', '30cc Single Serve']
+  },
+  {
+    id: 'spirit-fire-and-ice',
+    category: 'drinks',
+    subCategory: 'spirits',
+    name: 'Fire & Ice Original',
+    century: 'Glacier Melt Vodka • 30ml (30cc)',
+    price: 16,
+    priceUnit: 'Single Serve (30ml)',
+    dietary: ['vg', 'gf'],
+    description: 'Distilled with glacier meltwater and multi-filtered for a pristine, razor-sharp smoothness and velvety mouthfeel.',
+    popular: false,
+    tags: ['Glacier Crafted', '30cc Single Serve']
+  },
+
+  // --- SPIRITS: GIN (PAGE 2) ---
+  {
+    id: 'spirit-gordons-london-dry',
+    category: 'drinks',
+    subCategory: 'spirits',
+    name: "Gordon's London Dry",
+    century: 'Classic London Dry • 30ml (30cc)',
+    price: 12,
+    priceUnit: 'Single Serve (30ml)',
+    dietary: ['vg', 'gf'],
+    description: 'Triple-distilled with handpicked wild Tuscan juniper berries, coriander seeds, angelica root, and citrus peel.',
+    popular: false,
+    tags: ['London Dry Gin', '30cc Single Serve']
+  },
+  {
+    id: 'spirit-bombay-sapphire',
+    category: 'drinks',
+    subCategory: 'spirits',
+    name: 'Bombay Sapphire',
+    century: 'Vapour-Infused Gin • 30ml (30cc)',
+    price: 13,
+    priceUnit: 'Single Serve (30ml)',
+    dietary: ['vg', 'gf'],
+    description: 'Vapour-infused with 10 precious botanicals from across the globe, delivering a bright, aromatic and balanced palate.',
+    popular: false,
+    tags: ['Botanical Gin', '30cc Single Serve']
+  },
+  {
+    id: 'spirit-tanqueray-london-dry',
+    category: 'drinks',
+    subCategory: 'spirits',
+    name: 'Tanqueray London Dry',
+    century: 'Four-Botanical Classic • 30ml (30cc)',
+    price: 14,
+    priceUnit: 'Single Serve (30ml)',
+    dietary: ['vg', 'gf'],
+    description: 'Distilled four times with four timeless botanicals: juniper, peppery coriander, aromatic angelica, and sweet liquorice.',
+    popular: true,
+    tags: ['Classic Gin', '30cc Single Serve']
+  },
+  {
+    id: 'spirit-hendricks',
+    category: 'drinks',
+    subCategory: 'spirits',
+    name: "Hendrick's",
+    century: 'Rose & Cucumber Infusion • 30ml (30cc)',
+    price: 16,
+    priceUnit: 'Single Serve (30ml)',
+    dietary: ['vg', 'gf'],
+    description: 'Small-batch Scottish gin handcrafted with infusions of Bulgarian Damascena rose petals and crisp English cucumber.',
+    popular: true,
+    tags: ['Artisan Gin', '30cc Single Serve']
+  },
+
+  // --- SPIRITS: WHISKY & BOURBON (PAGE 2) ---
+  {
+    id: 'spirit-jim-beam',
+    category: 'drinks',
+    subCategory: 'spirits',
+    name: 'Jim Beam',
+    century: 'Kentucky Straight Bourbon • 30ml (30cc)',
+    price: 12,
+    priceUnit: 'Single Serve (30ml)',
+    dietary: ['vg', 'gf'],
+    description: 'Aged 4 years in newly charred American white oak barrels for classic notes of sweet vanilla, caramel, and toasted oak.',
+    popular: false,
+    tags: ['Kentucky Bourbon', '30cc Single Serve']
+  },
+  {
+    id: 'spirit-wild-turkey-bourbon',
+    category: 'drinks',
+    subCategory: 'spirits',
+    name: 'Wild Turkey Bourbon',
+    century: 'High-Rye Kentucky Bourbon • 30ml (30cc)',
+    price: 13,
+    priceUnit: 'Single Serve (30ml)',
+    dietary: ['vg', 'gf'],
+    description: 'Distilled with high rye mash and aged in heavy alligator-char barrels for a bold, spicy, and robust caramel character.',
+    popular: false,
+    tags: ['High Rye', '30cc Single Serve']
+  },
+  {
+    id: 'spirit-dimple',
+    category: 'drinks',
+    subCategory: 'spirits',
+    name: 'Dimple',
+    century: '15 Year Blended Scotch • 30ml (30cc)',
+    price: 14,
+    priceUnit: 'Single Serve (30ml)',
+    dietary: ['vg', 'gf'],
+    description: 'Historic Haig family blend aged for a full 15 years. Mellow toffee, honeyed orchard fruits, and gentle peat smoke.',
+    popular: false,
+    tags: ['Aged 15 Years', '30cc Single Serve']
+  },
+  {
+    id: 'spirit-monkey-shoulder',
+    category: 'drinks',
+    subCategory: 'spirits',
+    name: 'Monkey Shoulder',
+    century: 'Triple Speyside Malt • 30ml (30cc)',
+    price: 15,
+    priceUnit: 'Single Serve (30ml)',
+    dietary: ['vg', 'gf'],
+    description: 'Artfully blended from three premier Speyside single malts. Rich notes of orange zest, creamy vanilla, and spiced honey.',
+    popular: true,
+    tags: ['Triple Malt', '30cc Single Serve']
+  },
+  {
+    id: 'spirit-chivas-regal-12',
+    category: 'drinks',
+    subCategory: 'spirits',
+    name: 'Chivas Regal 12',
+    century: '12 Year Blended Scotch • 30ml (30cc)',
+    price: 15,
+    priceUnit: 'Single Serve (30ml)',
+    dietary: ['vg', 'gf'],
+    description: 'Round and creamy Strathisla single malt heart aged at least 12 years with wild herbs, honey, ripe apple, and hazelnut.',
+    popular: false,
+    tags: ['Aged 12 Years', '30cc Single Serve']
+  },
+  {
+    id: 'spirit-johnnie-walker-black-ruby',
+    category: 'drinks',
+    subCategory: 'spirits',
+    name: 'Johnnie Walker Black Ruby',
+    century: 'Ruby Cask Reserve • 30ml (30cc)',
+    price: 16,
+    priceUnit: 'Single Serve (30ml)',
+    dietary: ['vg', 'gf'],
+    description: 'Special release finished in wine and ruby casks with luscious raspberries, dark forest fruit jam, and delicate peat warmth.',
+    popular: true,
+    tags: ['Black Ruby Edition', '30cc Single Serve']
+  },
+  {
+    id: 'spirit-glenfiddich-12',
+    category: 'drinks',
+    subCategory: 'spirits',
+    name: 'Glenfiddich 12',
+    century: '12 Year Single Malt • 30ml (30cc)',
+    price: 17,
+    priceUnit: 'Single Serve (30ml)',
+    dietary: ['vg', 'gf'],
+    description: 'Matured in the finest American oak and European sherry casks. Distinctive fresh pear, subtle oak spice, and butterscotch finish.',
+    popular: true,
+    tags: ['Single Malt', '30cc Single Serve']
+  },
+
+  // --- HOMEMADE LEMONADE (PAGE 4) ---
+  {
+    id: 'lemonade-watermelon',
+    category: 'drinks',
+    subCategory: 'lemonades',
+    name: 'Watermelon Lemonade',
+    century: 'Fresh Artisan Lemonade',
+    price: '$8.50',
+    dietary: ['v', 'vg', 'gf'],
+    description: 'Lemon juice, watermelon, mint, strawberries.',
+    popular: true,
+    tags: ['Handmade Daily', 'Fresh Fruit']
+  },
+  {
+    id: 'lemonade-apple',
+    category: 'drinks',
+    subCategory: 'lemonades',
+    name: 'Apple Lemonade',
+    century: 'Fresh Artisan Lemonade',
+    price: '$8.50',
+    dietary: ['v', 'vg', 'gf'],
+    description: 'Apple, lemon, cinnamon.',
+    popular: false,
+    tags: ['Handmade Daily', 'Cinnamon Infused']
+  },
+  {
+    id: 'lemonade-rockmelon',
+    category: 'drinks',
+    subCategory: 'lemonades',
+    name: 'Rockmelon Lemonade',
+    century: 'Fresh Artisan Lemonade',
+    price: '$8.50',
+    dietary: ['v', 'vg', 'gf'],
+    description: 'Rockmelon, lemon, cucumber, mint.',
+    popular: false,
+    tags: ['Handmade Daily', 'Cooling Cucumber']
+  },
+
+  // --- SOFT DRINKS (PAGE 4) ---
+  {
+    id: 'soft-cola-fanta-sprite',
+    category: 'drinks',
+    subCategory: 'soft-drinks',
+    name: 'Cola / Fanta / Sprite',
+    century: 'Chilled Soft Beverage',
+    price: 6,
+    dietary: ['v', 'vg', 'gf'],
+    description: 'Choice of chilled classic refreshments: Coca-Cola, Fanta Orange, or Sprite.',
+    popular: false,
+    tags: ['Chilled Beverage']
+  },
+  {
+    id: 'soft-lemon-lime-bitters',
+    category: 'drinks',
+    subCategory: 'soft-drinks',
+    name: 'Lemon, Lime & Bitters',
+    century: 'Classic Refreshment',
+    price: 7,
+    dietary: ['vg', 'gf'],
+    description: 'Refreshing aromatic blend with Angostura bitters, fresh lime juice, and lemonade.',
+    popular: false,
+    tags: ['Classic LLB']
+  },
+  {
+    id: 'soft-turkish-cherry-juice',
+    category: 'drinks',
+    subCategory: 'soft-drinks',
+    name: 'Turkish Cherry Juice',
+    century: 'Traditional Anatolian Nectar',
+    price: 7,
+    dietary: ['v', 'vg', 'gf'],
+    description: 'Authentic imported Turkish sour cherry nectar (Vişne Suyu). Deep crimson, pleasantly tart and revitalizing.',
+    popular: true,
+    tags: ['Vişne Suyu', 'Imported Turkish']
+  },
+  {
+    id: 'soft-turkish-sprite',
+    category: 'drinks',
+    subCategory: 'soft-drinks',
+    name: 'Turkish Sprite',
+    century: 'Traditional Turkish Gazoz',
+    price: 6,
+    dietary: ['v', 'vg', 'gf'],
+    description: 'Nostalgic Turkish sparkling lemon-lime soda (Gazoz), light, effervescent, and delicately sweet.',
+    popular: false,
+    tags: ['Turkish Gazoz']
+  },
+  {
+    id: 'soft-organic-pomegranate-juice',
+    category: 'drinks',
+    subCategory: 'soft-drinks',
+    name: 'Organic Pomegranate Juice',
+    century: '100% Pure Cold Pressed Nectar',
+    price: '$8.50',
+    dietary: ['v', 'vg', 'gf'],
+    description: 'Pure 100% cold-pressed Mediterranean pomegranate juice (Nar Suyu), vibrant and packed with natural antioxidants.',
+    popular: true,
+    tags: ['100% Organic', 'Nar Suyu']
+  },
+
+  // --- PALACE HOT BEVERAGES ---
   {
     id: 'turkish-coffee',
     category: 'drinks',
+    subCategory: 'hot-drinks',
     name: 'Traditional Turkish Sand-Brewed Coffee',
     century: 'UNESCO Intangible Heritage',
     price: 7,
@@ -448,34 +1180,14 @@ export const menuItems = [
   {
     id: 'turkish-tea',
     category: 'drinks',
+    subCategory: 'hot-drinks',
     name: 'Rize Black Sea Tea (Çay)',
     century: 'Daily Tradition',
     price: 5,
     dietary: ['v', 'vg', 'gf'],
     description: 'Double-pot steeped organic black tea from the misty mountains of Rize, served in a traditional tulip crystal glass.',
     popular: false,
-    tags: ['Steeped Fresh']
-  },
-  {
-    id: 'yeniraki',
-    category: 'drinks',
-    name: "Yeni Rakı / Lion's Milk",
-    century: 'Spirit of Anatolia',
-    price: 14,
-    dietary: ['vg', 'gf'],
-    description: "Traditional Turkish anise-flavored spirit distilled from fresh grapes. Turns into cloudy 'Lion's Milk' when mixed with chilled water.",
-    popular: true,
-    tags: ['National Spirit']
-  },
-  {
-    id: 'pera-cocktails',
-    category: 'drinks',
-    name: 'Ottoman Palace Signature Cocktails',
-    century: 'Mixology Collection',
-    price: 22,
-    dietary: ['vg'],
-    description: 'Handcrafted cocktails featuring Turkish pomegranate, rosewater, mastic liqueur, Aegean fig infusions, and premium spirits.',
-    popular: true,
-    tags: ['House Cocktails']
+    tags: ['Steeped Fresh', 'Rize Organics']
   }
 ];
+
