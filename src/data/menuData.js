@@ -17,9 +17,9 @@ export const menuItems = [
     category: 'mezze',
     name: 'Mezze Mixed Platter for 2 people',
     century: 'Ottoman Sharing Tradition',
-    price: 39,
-    dietary: ['v', 'vg', 'gf-opt'],
-    description: 'Generous platter featuring 4 authentic house-made dips. Served with 1 fresh bread.',
+    price: 45,
+    dietary: ['vg'],
+    description: 'Assorted house-made mezze dips platter. Served with 1 bread.',
     popular: true,
     tags: ['Signature Platter', 'Sharing for 2']
   },
@@ -28,9 +28,9 @@ export const menuItems = [
     category: 'mezze',
     name: 'Mezze Mixed Platter for 4 people',
     century: 'Grand Feast Tradition',
-    price: 49,
-    dietary: ['v', 'vg', 'gf-opt'],
-    description: 'Grand assorted meze platter featuring a rich selection of authentic dips. Served with 2 fresh breads.',
+    price: 55,
+    dietary: ['vg'],
+    description: 'Grand assorted house-made mezze dips platter. Served with 2 breads.',
     popular: true,
     tags: ['Grand Banquet', 'Sharing for 4']
   },
@@ -41,7 +41,7 @@ export const menuItems = [
     century: '14th Century Heritage',
     price: 18,
     dietary: ['gf', 'df', 'v'],
-    description: 'Mashed chickpeas, blended with sesame paste (tahini), garlic, lemon juice, roasted nuts, and paprika. Served with bread.',
+    description: 'Mashed chickpeas, blended with sesame paste, garlic, lemon juice, roasted nuts and paprika. Served with bread.',
     popular: true,
     tags: ['Gluten-Free', 'Dairy-Free', 'Vegan']
   },
@@ -52,7 +52,7 @@ export const menuItems = [
     century: 'Levant Heritage',
     price: 18,
     dietary: ['gf', 'vg'],
-    description: 'Wood fire cooked eggplant, mashed with black tahini, garlic, strained yoghurt, and blue poppy seeds. Served with bread.',
+    description: 'Wood fire cooked eggplant, mashed with black tahini, garlic, strained yoghurt and blue poppy seeds. Served with bread.',
     popular: true,
     tags: ['Charcoal Smoked', 'Gluten-Free', 'Vegetarian']
   },
@@ -63,7 +63,7 @@ export const menuItems = [
     century: 'Anatolian Specialty',
     price: 18,
     dietary: ['gf', 'vg'],
-    description: 'Baked beetroot, mixed with garlic, sesame paste, olive oil, grand bazaar spices, and lemon strained yoghurt, topped with mix seeds. Served with bread.',
+    description: 'Baked beetroot, mixed with garlic, sesame paste, olive oil, grand bazaar spices and lemon strained yoghurt, topped with mix seeds. Served with bread.',
     popular: true,
     tags: ['House Signature', 'Gluten-Free', 'Vegetarian']
   },
@@ -84,21 +84,21 @@ export const menuItems = [
     name: 'Walnut Capsicum',
     century: 'Aleppo & Anatolian Heritage',
     price: 18,
-    dietary: ['gf', 'df', 'vg'],
+    dietary: ['gf', 'vg'],
     description: 'Roasted walnuts and capsicum with hot chili, olive oil with yoghurt and mixed nuts. Served with bread.',
     popular: true,
-    tags: ['Gluten-Free', 'Dairy-Free Option', 'Vegetarian']
+    tags: ['Gluten-Free', 'Vegetarian']
   },
   {
     id: 'fresh-bread',
     category: 'mezze',
-    name: 'Extra Freshly Baked Bread',
+    name: 'Extra freshly baked bread',
     century: 'Wood-Fired Daily',
     price: 6,
     dietary: ['v', 'vg'],
     description: 'Warm, fluffy Turkish bread freshly baked in-house.',
     popular: false,
-    tags: ['Fresh Daily', 'Vegetarian']
+    tags: ['Fresh Daily', 'Vegan']
   },
 
   // --- COLD APPETISERS ---
@@ -108,32 +108,32 @@ export const menuItems = [
     name: 'Vegan Köfte {Street Food of Istanbul}',
     century: 'Historic Street Heritage',
     price: 20,
-    dietary: ['v', 'vg', 'df'],
-    description: 'Made with bulgur (cracked wheat) mixed with onion, garlic, capsicum, and hot chilli. Served with wrapped flat bread and sour cherry sauce.',
+    dietary: ['v'],
+    description: 'Made with bulgar (cracked wheat) mixed with onion, garlic, capsicum and hot chilli. Served with wrapped flat bread and sour cherry sauce.',
     popular: true,
-    tags: ['Street Food Classic', 'Vegan', 'Dairy-Free']
+    tags: ['Street Food Classic', 'Vegan']
   },
   {
-    id: 'girit-ezme',
+    id: 'taze-fasulye-cold',
     category: 'cold-appetisers',
-    name: 'Girit Ezme Peynir {Cretan Style Nuts & Mashed Cheese}',
-    century: 'Cretan-Ottoman Tradition',
+    name: 'Taze Fasulye {Street Food of Istanbul}',
+    century: 'Istanbul Street Heritage',
     price: 22,
-    dietary: ['vg', 'gf-opt'],
-    description: 'Mashed cheese, wild herbs, roasted nuts and garlic, served with cold pressed olive oil and hot Turkish bread.',
+    dietary: ['v'],
+    description: 'Fresh green beans slow-cooked with tomatoes, onions, garlic and extra virgin olive oil (Served traditionally at room temperature).',
     popular: true,
-    tags: ['Artisanal Cheese', 'Vegetarian', 'GF Option']
+    tags: ['Street Food Classic', 'Vegan']
   },
   {
-    id: 'fried-seasonal-veg',
+    id: 'anatolia-eggplant-salad',
     category: 'cold-appetisers',
-    name: 'Fried Seasonal Vegetables',
-    century: 'Aegean Summer Recipe',
+    name: 'Anatolia Eggplant Salad',
+    century: 'Anatolian Heritage',
     price: 22,
-    dietary: ['vg', 'gf-opt'],
-    description: 'Golden fried seasonal vegetables served with flamed tomato, garlic yoghurt, and fresh bread.',
+    dietary: ['v'],
+    description: 'Roasted eggplant with capsicum, garlic and herbs with olive oil dressing.',
     popular: false,
-    tags: ['Vegetarian', 'GF Option']
+    tags: ['Vegan', 'Olive Oil Dressing']
   },
   {
     id: 'olive-salad',
@@ -142,7 +142,7 @@ export const menuItems = [
     century: 'Mediterranean Coast',
     price: 22,
     dietary: ['vg'],
-    description: 'Curated olives with roasted walnuts, sun-dried tomatoes, feta cheese, fresh herbs, garlic, and citrus dressing. Served with bread.',
+    description: 'With roasted walnuts, sun-dried tomatoes feta, herbs, garlic and citrus. Served with bread.',
     popular: false,
     tags: ['Vegetarian', 'Fresh Herbs']
   },
@@ -153,31 +153,31 @@ export const menuItems = [
     category: 'hot-appetisers',
     name: 'Finger Börek',
     century: 'Palace Classic',
-    price: 22,
+    price: 24,
     dietary: ['vg'],
-    description: 'Pan-fried homemade pastry filled with cheese and parsley, served with house sour cherry sauce.',
+    description: 'Pan-fried homemade pastry filled with cheese and parsley, served with sour cherry sauce.',
     popular: true,
     tags: ['Crispy Pastry', 'Vegetarian']
   },
   {
     id: 'pachanga-borek',
     category: 'hot-appetisers',
-    name: 'Paçanga Börek {15th Century}',
+    name: 'Pachanga Borek {15th Century}',
     century: '15th Century Imperial Palace',
-    price: 24,
+    price: 26,
     dietary: [],
-    description: 'Homemade pastry filled with melted mozzarella, parsley, and air-cured Turkish pastrami (pastırma), served with fragrant basil pesto.',
+    description: 'Homemade pastry filled with mozzarella, parsley and Turkish pastrami, served with basil pesto.',
     popular: true,
-    tags: ['Imperial Specialty', 'Pastırma']
+    tags: ['Imperial Specialty', 'Pastrami']
   },
   {
-    id: 'grilled-halloumi',
+    id: 'turkish-feta',
     category: 'hot-appetisers',
-    name: 'Grilled Halloumi',
+    name: 'Turkish Feta',
     century: 'Mediterranean Tradition',
-    price: 24,
+    price: 28,
     dietary: ['gf', 'vg'],
-    description: 'Golden pan-seared halloumi served with artisanal sweet fruit paste.',
+    description: 'Oven baked with garlic and olive.',
     popular: false,
     tags: ['Gluten-Free', 'Vegetarian']
   },
@@ -186,9 +186,9 @@ export const menuItems = [
     category: 'hot-appetisers',
     name: 'Meat Dolma',
     century: '16th Century Ottoman Recipe',
-    price: 24,
+    price: 26,
     dietary: ['gf'],
-    description: 'Seasonal vegetables stuffed with rice, tender lamb mince, fresh herbs, onion, and garlic, served with creamy yoghurt.',
+    description: 'Seasonal vegetables stuffed with rice, lamb mince, herbs, onion and garlic, served with yoghurt.',
     popular: true,
     tags: ['Traditional Lamb', 'Gluten-Free']
   },
@@ -199,7 +199,7 @@ export const menuItems = [
     century: 'Thracian Heritage',
     price: 28,
     dietary: ['gf-opt'],
-    description: 'Thinly sliced beef liver pan fried with dried chili and served with onion yogurt and soft lavash bread.',
+    description: 'Thinly sliced beef liver pan fried with dried chili and served with onion yogurt and lawash.',
     popular: false,
     tags: ['Authentic Delicacy', 'GF Option']
   },
@@ -208,55 +208,66 @@ export const menuItems = [
     category: 'hot-appetisers',
     name: 'Mantı',
     century: '13th Century Silk Road Heritage',
-    price: 22,
+    price: 26,
     dietary: [],
-    description: 'Extraordinary dish from Turkey: tiny handcrafted ravioli stuffed with a mixture of lamb mince, herbs, onions, and garlic. Topped with burnt butter, paprika, and garlic yogurt.',
+    description: 'Extraordinary dish from Turkey, tiny ravioli stuffed with a mixture of lamb mince, herbs, onions, and garlic. Topped with burnt butter, paprika, and yogurt.',
     popular: true,
     tags: ['Customer Favorite', 'Handmade Ravioli']
   },
   {
     id: 'prawns-guvec',
     category: 'hot-appetisers',
-    name: 'Prawns Güveç (Clay Pot)',
+    name: 'Prawns Guvec',
     century: 'Aegean Coastal Tradition',
-    price: 28,
+    price: 30,
     dietary: ['gf-opt'],
-    description: 'Baked tiger prawns with capsicum and eggplant, sauteed in a savory paste with butter, garlic, and cream. Served with Turkish bread.',
+    description: 'Baked prawns with capsicum and eggplant, sauteed in a paste with butter, garlic, and cream. Served with Turkish bread.',
     popular: true,
     tags: ['Sizzling Clay Pot', 'GF Option']
   },
 
   // --- MAIN COURSE ---
   {
-    id: 'sultan-ahmet-kofte',
+    id: 'kofte-iskender',
     category: 'mains',
-    name: 'Sultan Ahmet Köfte',
-    century: 'Historical Istanbul Recipe',
+    name: 'Kofte Iskender',
+    century: 'Bursa Culinary Heritage',
     price: 34,
-    dietary: [],
-    description: 'Historical Istanbul spiced meatball, grilled over charcoal and served with red cabbage bean salad, layered on a mashed eggplant polenta creamy base.',
+    dietary: ['gf-opt'],
+    description: 'Grilled lamb kofte patties on toasted Turkish bread, topped with homemade tomato sauce and burnt butter. Served with yoghurt.',
     popular: true,
-    tags: ['Charcoal Grilled', 'Historic Recipe']
+    tags: ['Charcoal Grilled', 'GF Option']
   },
   {
     id: 'ottoman-bundle',
     category: 'mains',
-    name: 'Ottoman Bundle {Kuzu Tandır 13th Century}',
+    name: 'Ottoman Bundle {Kuzu Tandir 13th Century}',
     century: '13th Century Royal Palace',
-    price: 42,
+    price: 44,
     dietary: ['df'],
-    description: '12-hour slow-cooked tender lamb, served with Palace rice (infused with dried fruit and toasted pine nuts), Grand Bazaar spices, and apricot-grape compote.',
+    description: '12 hour slow-cooked lamb, served with Palace rice (fruit and pine nuts), grand bazaar spices, with apricot and grape compote.',
     popular: true,
     tags: ['Signature Palace Dish', 'Best Seller', 'Dairy-Free']
   },
   {
+    id: 'pearl-barley-keskek',
+    category: 'mains',
+    name: 'Pearl Barley Keskek',
+    century: 'Anatolian Ceremonial Heritage',
+    price: 42,
+    dietary: [],
+    description: 'Slow cooked lamb tendir served over traditional wheat keskek, slowly cooked with our house-made smoked yoghurt, finished with fresh tomato sauce and burnt butter (traditionally served warm not hot).',
+    popular: true,
+    tags: ['Slow Cooked', 'Traditional Heritage']
+  },
+  {
     id: 'chicken-mahmudiyye',
     category: 'mains',
-    name: 'Chicken Mahmûdiyye {16th Century}',
+    name: 'Chicken Mahmudiyye {16th Century}',
     century: '16th Century Süleyman the Magnificent',
     price: 36,
     dietary: ['df', 'gf-opt'],
-    description: 'Tender chicken braised with sultanas, nuts, and Grand Bazaar spices. Served with aromatic saffron rice.',
+    description: 'Tender chicken braised with sultanas, nuts, grand bazaar spices. Served with saffron rice.',
     popular: true,
     tags: ['Imperial Court Recipe', 'Dairy-Free', 'GF Option']
   },
@@ -267,42 +278,42 @@ export const menuItems = [
     century: 'Chef Signature Specialty',
     price: 38,
     dietary: ['gf'],
-    description: 'Succulent chicken tenderloin flavoured with herbs, rested in olive oil covered with sunflower seeds, layered on a bed of creamy spinach, pumpkin, and caramelized onion with cream.',
+    description: 'Chicken tenderloin flavoured with herbs, rested in olive oil covered with sunflower seeds, layered on a bed of creamy spinach, pumpkin and caramelized onion with cream.',
     popular: true,
     tags: ["Chef's Creation", 'Gluten-Free']
   },
   {
-    id: 'summer-breeze',
+    id: 'asma-yapraginda-levrek',
     category: 'mains',
-    name: 'Summer Breeze',
+    name: 'Asma Yapraginda Levrek',
     century: 'Aegean Seafood Heritage',
     price: 38,
-    dietary: ['gf'],
-    description: 'Pan-fried fresh seasonal fish, served with mashed creamy cheese cauliflower.',
+    dietary: ['gf-opt'],
+    description: 'Vine Leaf wrapped Nile Perch, served with puff pastry, lemon labneh and cherry sauce.',
     popular: false,
-    tags: ['Catch of the Season', 'Gluten-Free']
+    tags: ['Vine Leaf Wrapped', 'GF Option']
   },
   {
     id: 'ali-nazik',
     category: 'mains',
-    name: 'Ali Nazik Kebabı',
+    name: 'Ali Nazik Kebabi',
     century: 'Gaziantep Culinary Heritage',
-    price: 38,
-    dietary: ['gf'],
-    description: 'Chargrilled ground lamb skewers served over velvety smoked eggplant puree with garlic yoghurt, topped with rich foaming butter sauce.',
+    price: 42,
+    dietary: ['gf-opt'],
+    description: 'Chargrilled ground lamb skewers served over smoked eggplant purée with garlic yoghurt and topped with a rich butter sauce.',
     popular: true,
-    tags: ['Gaziantep Legend', 'Gluten-Free']
+    tags: ['Gaziantep Legend', 'GF Option']
   },
   {
     id: 'mutancana',
     category: 'mains',
-    name: 'Mutancana Palace Dish',
+    name: 'Mutancana Palace Dish {15th Century}',
     century: '15th Century Fatih Sultan Mehmed',
     price: 42,
-    dietary: [],
-    description: 'Slow braised beef ribs served on carrot tarator and couscous base with rich spiced red plum sauce.',
+    dietary: ['gf'],
+    description: '16 hour slow cooked beef ribs, resting on creamy saffron polenta, paired with figs, prunes & lightly roasted nuts finished with a rich velvety red plum sauce.',
     popular: true,
-    tags: ['Imperial Masterpiece', 'Slow Braised Ribs']
+    tags: ['Imperial Masterpiece', 'Gluten-Free']
   },
   {
     id: 'seasonal-salad',
@@ -310,10 +321,10 @@ export const menuItems = [
     name: 'Seasonal Salad',
     century: 'Garden Fresh Daily',
     price: 18,
-    dietary: ['gf', 'v', 'vg'],
+    dietary: ['gf'],
     description: 'Fresh crisp seasonal greens, garden vegetables, sumac, and pomegranate olive oil dressing.',
     popular: false,
-    tags: ['Gluten-Free', 'Vegan']
+    tags: ['Gluten-Free', 'Garden Fresh']
   },
 
   // --- LOCKSMITH'S TABLE (RAKI ÇİLİNGİR SOFRASI) ---
@@ -323,9 +334,10 @@ export const menuItems = [
     name: 'Pera Meyhane Fixed Menu {Çilingir Sofrası}',
     century: 'Centuries-Old Meyhane Ritual',
     price: 89,
+    priceUnit: 'per person',
     dietary: ['Per Person', 'First Drink Included'],
     description:
-      'The authentic Locksmith’s Feast designed for sharing with Rakı or Wine. Includes Cold Appetisers (Chili Meze, Haydari, Girit Ezme, Çiğ Köfte & Fried Vegetables), Hot Appetisers (Paçanga Börek, Dolma, Liver or Prawns Güveç), and Main Course (Signature Mixed Charcoal Grill). First drink included.',
+      'Sharing with Raki or Wine (First drink included). Cold Appetisers: Chili Meze, Haydari, Girit Ezme, Cig Kofte & Smoky Eggplant Salad. Hot Appetisers: Pachanga Borek, Dolma, Liver or Prawn Güveç. Main: Mixed Grill.',
     popular: true,
     tags: ['Complete Feast', 'First Drink Included', 'Locksmith Table']
   },
@@ -334,57 +346,35 @@ export const menuItems = [
   {
     id: 'karniyarik-veg',
     category: 'vegetarian',
-    name: 'Karnıyarık {Turkish Fire-Roasted Stuffed Eggplant}',
+    name: 'Karniyarik',
     century: 'Classic Ottoman Vegetarian',
     price: 29,
-    dietary: ['v', 'vg', 'df'],
-    description: 'Fire-roasted eggplant stuffed with plant-based mince, capsicum, onion, garlic, tomato, and fresh herbs. Served with rice.',
+    dietary: ['v-opt', 'vg'],
+    description: '{Turkish fire roasted stuffed eggplant} Plant-based mince, capsicum, onion, garlic, tomato & herbs served with rice and yoghurt with cucumber.',
     popular: true,
-    tags: ['100% Plant-Based', 'Vegan', 'Dairy-Free']
+    tags: ['Plant-Based', 'Vegan Option']
   },
   {
-    id: 'sultan-favourite-veg',
+    id: 'taze-fasulye-veg',
     category: 'vegetarian',
-    name: "Sultan Favourite {Mini Plant-Based Meatballs}",
-    century: 'Royal Palace Vegetarian',
+    name: 'Taze Fasulye',
+    century: 'Anatolian Plant-Based',
     price: 32,
-    dietary: ['vg', 'v-opt'],
-    description: 'Creamy fire-roasted eggplant puree topped with tender plant-based meatballs and finished with warm spiced tomato sauce.',
+    dietary: ['gf', 'v'],
+    description: 'Green beans with plant based mince with tomato, garlic & chilli served with rice.',
     popular: true,
-    tags: ['Plant-Based', 'Vegetarian']
+    tags: ['Gluten-Free', 'Vegan']
   },
   {
-    id: 'veg-moussaka',
+    id: 'anatolian-clay-pot',
     category: 'vegetarian',
-    name: 'Vegetarian Ottoman Moussaka',
-    century: 'Aegean Heritage Recipe',
+    name: 'Anatolian Clay Pot',
+    century: 'Anatolian Plant-Based',
     price: 32,
-    dietary: ['vg'],
-    description: 'Layered eggplant, capsicum, onion, and plant-based mince in rich tomato sauce, topped with creamy béchamel, oven-baked to perfection and served with rice.',
+    dietary: ['v'],
+    description: 'Plant based chicken cooked with capsicum, garlic, onion and tomato, served with rice.',
     popular: true,
-    tags: ['Baked to Order', 'Vegetarian']
-  },
-  {
-    id: 'vegan-kofte-veg-tab',
-    category: 'vegetarian',
-    name: 'Vegan Köfte {Street Food of Istanbul}',
-    century: 'Historic Street Heritage',
-    price: 20,
-    dietary: ['v', 'vg', 'df'],
-    description: 'Handcrafted cracked wheat bulgur with onion, garlic, capsicum, and hot chilli. Served with wrapped flat bread and sour cherry sauce.',
-    popular: false,
-    tags: ['Vegan', 'Dairy-Free']
-  },
-  {
-    id: 'fried-veg-tab',
-    category: 'vegetarian',
-    name: 'Fried Seasonal Vegetables',
-    century: 'Aegean Summer Recipe',
-    price: 22,
-    dietary: ['vg', 'gf-opt'],
-    description: 'Golden fried seasonal vegetables served with flamed tomato, garlic yoghurt, and bread.',
-    popular: false,
-    tags: ['Vegetarian', 'GF Option']
+    tags: ['Vegan', 'Clay Pot']
   },
 
   // --- PALACE DESSERTS ---
@@ -393,30 +383,30 @@ export const menuItems = [
     category: 'desserts',
     name: 'Holy Mud Pistachio',
     century: 'Chef Signature Dessert',
-    price: 18,
+    price: 20,
     dietary: ['vg'],
-    description: 'Finely shredded phyllo pastry filled with premium Antep pistachio, baked with naturally sweet syrup. Served with rich vanilla ice cream.',
+    description: 'Finely shredded phyllo pastry with pistachio, baked with naturally sweet syrup. Served with vanilla ice cream.',
     popular: true,
     tags: ['Antep Pistachio', 'Chef Signature']
   },
   {
     id: 'kunefe',
     category: 'desserts',
-    name: 'Künefe',
+    name: 'Kunefe',
     century: 'Hatay Heritage Recipe',
-    price: 20,
+    price: 24,
     dietary: ['vg'],
-    description: 'A traditional Turkish dessert made with shredded phyllo pastry, melting sweet stretch cheese, and aromatic syrup, garnished with vibrant crushed pistachios.',
+    description: 'A traditional Turkish dessert made with shredded phyllo pastry, cheese and sweet syrup garnished with pistachios.',
     popular: true,
     tags: ['Baked Hot to Order', 'Turkish Classic']
   },
   {
     id: 'candied-pumpkin',
     category: 'desserts',
-    name: 'Candied Pumpkin & Ice Cream {Kabak Tatlısı}',
+    name: 'Candied Pumpkin & Ice Cream',
     century: 'Ottoman Court Confection',
     price: 15,
-    dietary: ['gf', 'v-opt', 'vg'],
+    dietary: ['gf', 'v-opt'],
     description: 'Caramelized candied spiced pumpkin glazed in raw syrup, served with creamy ice cream.',
     popular: false,
     tags: ['Gluten-Free', 'Vegan Option']
@@ -424,7 +414,7 @@ export const menuItems = [
   {
     id: 'chefs-special-dessert',
     category: 'desserts',
-    name: "Chef's Special Dessert",
+    name: "Chefs Special Dessert - Ask our Team",
     century: 'Daily Palace Surprise',
     price: 15,
     dietary: ['vg'],
