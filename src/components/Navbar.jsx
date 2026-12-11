@@ -127,6 +127,34 @@ export default function Navbar({
                 <span style={{ color: 'var(--text-secondary)', fontSize: '0.74rem' }}>(689 reviews)</span>
               </a>
 
+              {/* TripAdvisor CTA Badge */}
+              <a
+                href={siteConfig.contact.tripadvisorUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="topbar-tripadvisor-cta"
+                title="Pera Palace Ottoman on TripAdvisor"
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '0.4rem',
+                  padding: '0.2rem 0.65rem',
+                  borderRadius: '16px',
+                  background: 'rgba(255, 255, 255, 0.08)',
+                  border: '1px solid rgba(52, 224, 161, 0.45)',
+                  color: '#FFF',
+                  fontSize: '0.78rem',
+                  fontWeight: '600',
+                  textDecoration: 'none',
+                  transition: 'all 0.2s ease'
+                }}
+              >
+                <svg viewBox="0 0 24 24" width="14" height="14" style={{ flexShrink: 0 }} fill="#34E0A1" aria-hidden="true">
+                  <path d="M12 5c-3.14 0-5.94.75-8.11 1.98H1.5l1.62 2.28A5.48 5.48 0 0 0 1 13.5 5.5 5.5 0 0 0 6.5 19c1.9 0 3.57-.96 4.56-2.42L12 18l.94-1.42A5.49 5.49 0 0 0 17.5 19a5.5 5.5 0 0 0 5.5-5.5c0-1.71-.78-3.24-2.01-4.24L22.5 6.98h-2.39C17.94 5.75 15.14 5 12 5zm0 1.75c2.2 0 4.24.47 5.88 1.25H6.12C7.76 7.22 9.8 6.75 12 6.75zM6.5 9.75a3.75 3.75 0 1 1 0 7.5 3.75 3.75 0 0 1 0-7.5zm11 0a3.75 3.75 0 1 1 0 7.5 3.75 3.75 0 0 1 0-7.5zm-11 1.75a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm11 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4z" />
+                </svg>
+                <span style={{ color: '#34E0A1', fontWeight: '700' }}>TripAdvisor</span>
+              </a>
+
               <a
                 href={siteConfig.contact.googleMapsUrl}
                 target="_blank"
@@ -385,6 +413,30 @@ export default function Navbar({
             </svg>
             <span style={{ color: '#FBBC05', fontWeight: '700' }}>Google 4.8 ★</span>
             <span style={{ color: 'var(--text-secondary)' }}>(689 Reviews)</span>
+          </a>
+
+          <a
+            href={siteConfig.contact.tripadvisorUrl}
+            target="_blank"
+            rel="noreferrer"
+            style={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              gap: '0.45rem',
+              padding: '0.45rem 0.75rem',
+              borderRadius: '8px',
+              background: 'rgba(255, 255, 255, 0.05)',
+              border: '1px solid rgba(52, 224, 161, 0.4)',
+              color: '#FFF',
+              fontSize: '0.82rem',
+              textDecoration: 'none'
+            }}
+          >
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="#34E0A1" aria-hidden="true">
+              <path d="M12 5c-3.14 0-5.94.75-8.11 1.98H1.5l1.62 2.28A5.48 5.48 0 0 0 1 13.5 5.5 5.5 0 0 0 6.5 19c1.9 0 3.57-.96 4.56-2.42L12 18l.94-1.42A5.49 5.49 0 0 0 17.5 19a5.5 5.5 0 0 0 5.5-5.5c0-1.71-.78-3.24-2.01-4.24L22.5 6.98h-2.39C17.94 5.75 15.14 5 12 5zm0 1.75c2.2 0 4.24.47 5.88 1.25H6.12C7.76 7.22 9.8 6.75 12 6.75zM6.5 9.75a3.75 3.75 0 1 1 0 7.5 3.75 3.75 0 0 1 0-7.5zm11 0a3.75 3.75 0 1 1 0 7.5 3.75 3.75 0 0 1 0-7.5zm-11 1.75a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm11 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4z" />
+            </svg>
+            <span style={{ color: '#34E0A1', fontWeight: '700' }}>TripAdvisor</span>
           </a>
         </div>
 

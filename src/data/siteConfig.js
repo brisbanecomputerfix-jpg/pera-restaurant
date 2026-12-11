@@ -31,7 +31,9 @@ export const siteConfig = {
     whatsappUrl:
       'https://wa.me/61421777741?text=Hello%20Pera%20Palace,%20I%20would%20like%20to%20inquire%20about%20a%20booking',
     openTableUrl: 'https://www.opentable.com.au/r/pera-palace-ottoman-wynnum',
-    openTableSearchUrl: 'https://www.opentable.com.au/s?term=Pera+Palace+Ottoman+Wynnum'
+    openTableSearchUrl: 'https://www.opentable.com.au/s?term=Pera+Palace+Ottoman+Wynnum',
+    tripadvisorUrl:
+      'https://www.tripadvisor.com.au/Restaurant_Review-g255068-d27596560-Reviews-Pera_Palace_Ottoman-Brisbane_Brisbane_Region_Queensland.html'
   },
 
   openTable: {
