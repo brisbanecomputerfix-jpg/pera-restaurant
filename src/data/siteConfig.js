@@ -21,11 +21,11 @@ export const siteConfig = {
     instagram: 'https://www.instagram.com/perapalaceottoman',
     facebook: 'https://www.facebook.com/perapalaceottoman',
     googleMapsUrl:
-      'https://www.google.com/maps/place/Pera+Palace+Ottoman/@-27.4448851,153.1712144,17z/data=!3m1!4b1!4m6!3m5!1s0x6b915f31f09e24e1:0x777c4044b5212c71!8m2!3d-27.4448899!4d153.1737893!16s%2Fg%2F11v45gh6tw?entry=ttu',
+      'https://www.google.com/maps/place/Pera+Palace+Ottoman+Turkish+Restaurant/@-27.4448899,153.1737893,17z/data=!4m6!3m5!1s0x6b915f31f09e24e1:0x777c4044b5212c71!8m2!3d-27.4448899!4d153.1737893!16s%2Fg%2F11v45gh6tw?entry=ttu&g_ep=EgoyMDI2MTIwOC4wIKXMDSoASAFQAw%3D%3D',
     googleDirectionsUrl:
-      'https://www.google.com/maps/dir//Pera+Palace+Ottoman/@-27.4448899,153.1737893,17z/data=!4m8!4m7!1m0!1m5!1m1!1s0x6b915f31f09e24e1:0x777c4044b5212c71!2m2!1d153.1737893!2d-27.4448899',
+      'https://www.google.com/maps/dir//Pera+Palace+Ottoman+Turkish+Restaurant/@-27.4448899,153.1737893,17z/data=!4m8!4m7!1m0!1m5!1m1!1s0x6b915f31f09e24e1:0x777c4044b5212c71!2m2!1d153.1737893!2d-27.4448899',
     googleReviewUrl:
-      'https://www.google.com/maps/place/Pera+Palace+Ottoman/@-27.4448899,153.1737893,17z/data=!4m8!3m7!1s0x6b915f31f09e24e1:0x777c4044b5212c71!8m2!3d-27.4448899!4d153.1737893!9m1!1b1',
+      'https://www.google.com/maps/place/Pera+Palace+Ottoman+Turkish+Restaurant/@-27.4448899,153.1737893,17z/data=!4m6!3m5!1s0x6b915f31f09e24e1:0x777c4044b5212c71!8m2!3d-27.4448899!4d153.1737893!16s%2Fg%2F11v45gh6tw?entry=ttu&g_ep=EgoyMDI2MTIwOC4wIKXMDSoASAFQAw%3D%3D',
     googleWriteReviewUrl:
       'https://search.google.com/local/writereview?placeid=ChIJ4SSe8DFfkWsRcSwhvURAfHc',
     whatsappUrl:
