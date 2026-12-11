@@ -122,7 +122,7 @@ export default function Footer({ setActivePage, openBookingModal }) {
                 }}
                 title="View Pera Palace on Google Reviews"
               >
-                <span>Google 4.8★ (667)</span>
+                <span>Google 4.8★ (689)</span>
                 <ExternalLink size={13} />
               </a>
             </div>

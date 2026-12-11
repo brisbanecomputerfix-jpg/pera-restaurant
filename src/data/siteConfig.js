@@ -6,7 +6,7 @@ export const siteConfig = {
   slogan: 'Bridging Cultures Through Imperial Cuisine',
   motto: 'Flavours from Türkiye, Middle East, Mediterranean to The Balkans',
   rating: '4.8',
-  reviewCount: '667',
+  reviewCount: '689',
 
   contact: {
     address: '2/70 Edith St, Wynnum QLD 4178, Australia',
@@ -70,7 +70,7 @@ export const siteConfig = {
     { title: 'Imperial Heritage', desc: '13th to 19th Century Palace Recipes' },
     { title: '100% Authentic', desc: 'Charcoal Grill & Copperware Cooking' },
     { title: 'Halal Certified', desc: 'Premium Handcrafted Meats' },
-    { title: "Wynnum's Finest", desc: '4.8 ★ (667 Google Reviews)' }
+    { title: "Wynnum's Finest", desc: '4.8 ★ (689 Google Reviews)' }
   ],
 
   highlights: {

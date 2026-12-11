@@ -133,7 +133,7 @@ export default function ReviewsSection() {
             className="btn-secondary"
             style={{ padding: '0.75rem 1.6rem', fontSize: '0.9rem' }}
           >
-            <span>Read All 667 Reviews on Google (4.8 ★)</span>
+            <span>Read All 689 Reviews on Google (4.8 ★)</span>
             <ExternalLink size={15} />
           </a>
         </div>

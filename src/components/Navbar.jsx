@@ -76,7 +76,7 @@ export default function Navbar({
               fontSize: '0.8125rem'
             }}
           >
-            {/* Left: Location & Live Open/Closed Status Light & Google 4.8 (667) Rating */}
+            {/* Left: Location & Live Open/Closed Status Light & Google 4.8 (689) Rating */}
             <div
               className="topbar-left"
               style={{
@@ -95,13 +95,13 @@ export default function Navbar({
                 <span>{liveStatus.displayText}</span>
               </div>
 
-              {/* Google Reviews 4.8 (667) CTA Badge */}
+              {/* Google Reviews 4.8 (689) CTA Badge */}
               <a
                 href={siteConfig.contact.googleReviewUrl}
                 target="_blank"
                 rel="noreferrer"
                 className="topbar-google-cta"
-                title="Pera Palace Ottoman - 4.8 Stars (667 Google Reviews)"
+                title="Pera Palace Ottoman - 4.8 Stars (689 Google Reviews)"
                 style={{
                   display: 'inline-flex',
                   alignItems: 'center',
@@ -124,7 +124,7 @@ export default function Navbar({
                   <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" />
                 </svg>
                 <span style={{ color: '#FBBC05', fontWeight: '700' }}>4.8 ★</span>
-                <span style={{ color: 'var(--text-secondary)', fontSize: '0.74rem' }}>(667 reviews)</span>
+                <span style={{ color: 'var(--text-secondary)', fontSize: '0.74rem' }}>(689 reviews)</span>
               </a>
 
               <a
@@ -384,7 +384,7 @@ export default function Navbar({
               <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" />
             </svg>
             <span style={{ color: '#FBBC05', fontWeight: '700' }}>Google 4.8 ★</span>
-            <span style={{ color: 'var(--text-secondary)' }}>(667 Reviews)</span>
+            <span style={{ color: 'var(--text-secondary)' }}>(689 Reviews)</span>
           </a>
         </div>
 

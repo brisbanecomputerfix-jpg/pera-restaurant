@@ -246,7 +246,7 @@ export default function HeroSection({ setActivePage, openBookingModal }) {
                   <Star size={15} fill="#FBBC05" color="#FBBC05" />
                   <span style={{ color: '#FFF' }}>4.8 / 5.0</span>
                   <span style={{ color: 'var(--text-muted)', fontWeight: '400' }}>
-                    (667 Reviews)
+                    (689 Reviews)
                   </span>
                 </div>
 

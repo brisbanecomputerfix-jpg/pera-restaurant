@@ -113,6 +113,6 @@ export const awardsData = [
   {
     year: '2023 - 2025',
     title: "Travellers' Choice & Top Rated",
-    org: 'Google 4.8★ (667 Reviews)'
+    org: 'Google 4.8★ (689 Reviews)'
   }
 ];

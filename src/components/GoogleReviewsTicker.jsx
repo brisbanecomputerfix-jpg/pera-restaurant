@@ -44,7 +44,7 @@ export default function GoogleReviewsTicker() {
                     <Star key={i} size={14} fill="#FBBC05" color="#FBBC05" />
                   ))}
                 </div>
-                <span className="google-reviews-count">(667 Google Reviews)</span>
+                <span className="google-reviews-count">(689 Google Reviews)</span>
               </div>
               <p className="google-live-subtext">Real-Time Customer Experiences & Reviews</p>
             </div>

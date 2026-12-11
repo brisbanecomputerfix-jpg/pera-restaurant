@@ -282,7 +282,7 @@ export default function OpenTableSection({ openBookingModal }) {
               </div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
                 <Star size={15} color="var(--gold-primary)" fill="var(--gold-primary)" />
-                <span>4.8★ (667 Reviews)</span>
+                <span>4.8★ (689 Reviews)</span>
               </div>
             </div>
           </form>
